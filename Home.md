@@ -109,7 +109,7 @@ feat/이슈번호-기능 `feat/22-login`
 |    |    |    |    |    | **1**  | **2**  |
 | **3**  | 4  | 5  | 6  | 7  | 8  | **9**  |
 | **10** | 11 | 12 | 13 | 14 | 15 | **16** |
-| **17** | 18 | 19 | [20](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/fungle/wiki/20250220-(%EB%AA%A9)) | 21 | 22 | **23** |
+| **17** | 18 | 19 | [20](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/fungle/wiki/20250220-(%EB%AA%A9)) | [21](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/fungle/wiki/20250221(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 22 | **23** |
 | **24** | 25 | 26 | 27 | 28 |    |    |
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
