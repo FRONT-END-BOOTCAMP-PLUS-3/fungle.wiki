@@ -4,6 +4,7 @@
 ❤️ 펀글 프로젝트에 오신 것을 환영합니다 🤗
 <br>
 <br>
+
 # 👪 펀글 프로젝트의 구성원
 
 | [정현수(T)](https://github.com/hyun9758)                                                                 | [김민경](https://github.com/m01310g)                                                                | [손혜인](https://github.com/hyein07100)                                                               | [빈운기](https://github.com/goorm12)                                                                   |
